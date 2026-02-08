@@ -1,0 +1,60 @@
+.landing .content .contact-sec {
+    position: absolute;
+    color: white;
+    top: 5%;
+    left: 13%;
+    width: 600px;
+}
+.landing .content .contact-sec h1 {
+    font-size: 70px;
+}
+.landing .content .contact-sec .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.landing .content .contact-sec .form input {
+    width: 100%;
+    padding: 10px 15px;
+    /* border: none; */
+    color: white;
+    background-color: transparent;
+}
+.landing .content .contact-sec .form input:focus {
+    outline: none;
+}
+.landing .content .contact-sec .form textarea {
+    height: 300px;
+    padding: 10px 15px;
+    /* border: none; */
+    color: white;
+    background-color: transparent;
+}
+.landing .content .contact-sec .form textarea:focus {
+    outline: none;
+}
+.landing .content .contact-sec button {
+    margin: 15px 0 0;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.landing .content .contact-sec button:hover {
+    transform: scale(1.05);
+    background-color: #005fa3;
+}
+
+@media (max-width: 735px) {
+    .landing .content .contact-sec {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        max-width: 500px;
+        text-align: center;
+    }
+}

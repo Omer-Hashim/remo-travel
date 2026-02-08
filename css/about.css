@@ -1,0 +1,68 @@
+
+.landing .content .about-text {
+    position: absolute;
+    color: white;
+    top: 20%;
+    left: 13%;
+}
+.landing .content .about-text h1 {
+    font-size: 70px;
+}
+.landing .content .about-text > p {
+    margin-bottom: 40px;
+}
+.landing .content .about-text .team-sec h2 {
+    font-size: 40px;
+}
+.landing .content .about-text .team-boxes {
+    display: flex;
+    justify-content: space-between;
+}
+.landing .content .about-text .team-boxes .box {
+    background-color: rgb(255 255 255 / 12%);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.landing .content .about-text .team-boxes .box button {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.landing .content .about-text .team-boxes .box button:hover {
+    transform: scale(1.05);
+    background-color: #005fa3;
+}
+@media (max-width: 975px) {
+    .landing .content .about-text {
+        top: 5%;
+    }
+    .landing .content .about-text .team-sec {
+        align-items: center;
+    }
+    .landing .content .about-text .team-boxes {
+        flex-direction: column;
+        max-width: 400px;
+        justify-content: center;
+        gap: 15px;
+        margin: auto;
+    }
+}
+@media (max-width: 670px) {
+    .landing {
+        height: calc(115vh - 72px);
+    }
+     .landing .content .about-text {
+        left: 0;
+        text-align: center;
+     }
+     .landing .about-text h1 {
+        font-size: 40px;
+    }
+}

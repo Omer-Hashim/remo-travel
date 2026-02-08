@@ -1,0 +1,342 @@
+/* Start Global Setting */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Work Sans", sans-serif;
+}
+/* End Global Setting */
+/* Start Navbar */
+.navbar {
+    width: 100%;
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.navbar .icon-sec {
+    display: flex;
+    align-items: center;
+}
+.navbar .icon-sec img {
+    width: 40px;
+
+} 
+.navbar .icon-sec span {
+    margin-left: 5px;
+    font-weight: bold;
+    font-size: 26px;
+} 
+
+.navbar .pages-sec ul {
+    list-style: none;
+    display: flex;
+    padding-left: 0;
+    font-size: 18px;
+    margin: 0;
+}
+.navbar .pages-sec ul li {
+    margin: 0 10px;
+}
+.navbar .pages-sec ul li a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    transition: font-weight 0.3s ease;
+}
+.navbar .pages-sec ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: width 0.3s ease;
+
+}
+.navbar .pages-sec ul li a:hover {
+    font-weight: 700;
+}
+.navbar .pages-sec ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar .search-sec {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navbar .search-sec input {
+    padding: 10px;
+    border-radius: 15px;
+    width: 258px;
+}
+.navbar .search-sec input:focus {
+    outline: none;
+}
+.navbar .search-sec input::placeholder {
+    color: #007acc;
+}
+.navbar .search-sec button {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.navbar .search-sec button:hover {
+    transform: scale(1.05);
+    font-weight: 700;
+    background-color: #005fa3;
+}
+
+@media (max-width: 970px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .navbar .search-sec {
+        justify-content: center;
+        width: 100%;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar .search-sec {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+    .navbar .search-sec .buttons {
+        margin-top: 5px;
+    }
+}
+/* End Navbar */
+/* Start Landing */
+.landing {
+    position: relative;
+    background-image: url(/images/sunset-with-city.jpg);
+    background-size: cover;
+    height: calc(100vh - 72px);
+}
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 60%);
+}
+.landing .content::before {
+    content: "";
+    position: absolute;
+    background-color: white;
+    width: 3px;
+    height: 230px;
+    left: 30px;
+    top: 100px;
+}
+.landing .content .text {
+    position: absolute;
+    color: white;
+    top: 20%;
+    left: 13%;
+    width: 560px;
+}
+.landing .text h1 {
+    margin: 0 0 80px;
+    font-size: 70px;
+}
+.landing .content .text p {
+    margin-bottom: 50px;
+    width: 300px;
+    font-weight: bold;
+}
+.landing .content .text button {
+    cursor: pointer;
+    padding: 15px 30px;
+    border-radius: 10px;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.landing .content .text button:hover {
+    transform: scale(1.05);
+    background-color: #005fa3;
+}
+
+
+.landing .content .icons {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    left: 12px;
+    top: 400px;
+}
+.landing .content .icons a {
+    cursor: pointer;
+    margin: 0 0 15px;
+}
+.landing .content .icons img {
+    width: 40px;
+}
+@media (max-width: 670px) {
+    .landing .content::before {
+        display: none;
+    }
+    .landing .content .text {
+        width: 100%;
+        left: 0;
+        text-align: center;
+    }
+    .landing .content .text p {
+        width: 100%;
+    }
+    .landing .content .icons {
+        flex-direction: row;
+        top: 90%;
+        width: 100%;
+        left: 0;
+        justify-content: space-between;
+    }
+}
+@media (max-width: 530px) {
+    .landing .text h1 {
+        font-size: 40px;
+    }
+}
+
+
+
+.recommend-container {
+    position: absolute;
+    width: 100%;
+    max-width: 700px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    top: 10px;
+    right: 20px;
+}
+@media (max-width: 713px) {
+    .recommend-container {
+        right: 0;
+    }
+}
+
+
+.time-bar {
+    position: relative;
+  background-color: #2ecc71;
+  color: white;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+.time-bar .close {
+    position: absolute;
+    right: 20px;
+    color: black;
+    cursor: pointer;
+}
+
+
+.rec-list {
+  height: 350px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+
+.rec-item {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.rec-item:hover {
+  background-color: #f9f9f9;
+}
+
+
+.rec-img {
+  width: 300px;
+  height: 300px;
+  background-color: #ccc; 
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+
+.rec-info {
+  flex-grow: 1;
+  padding: 0 15px;
+  margin: 10px 0;
+}
+
+.rec-title {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.rec-desc {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+  line-height: 1.4;
+}
+
+
+.visit-btn {
+  padding: 8px 16px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.visit-btn:hover {
+  background-color: #555;
+}
+
+
+.rec-list::-webkit-scrollbar {
+  width: 8px;
+}
+.rec-list::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+.rec-list::-webkit-scrollbar-thumb {
+  background: #ccc; 
+  border-radius: 4px;
+}
+.rec-list::-webkit-scrollbar-thumb:hover {
+  background: #aaa; 
+}
+/* End Landing */
